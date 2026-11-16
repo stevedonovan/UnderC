@@ -124,6 +124,10 @@ remain reserved even when their semantics are outside this dialect.
 
 ## Requirements and build
 
+A direct Linux build using the Lua-based Lake build system is also available.
+Run `lake -j 4` from the repository root, then `lake test`. See
+[Building with Lake](BUILD-LAKE.md) for options and installation instructions.
+
 The source tree builds the interpreter engine as an installable library, and
 the `ucc` command-line interface, the `venv` launcher, and the `embed` example
 as separate consumers of the installed package. It requires CMake 3.16 or
